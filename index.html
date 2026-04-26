@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Школьные уроки</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #52616b;
+      --line: #d9e2ec;
+      --accent: #0b7285;
+      --accent-soft: #e3fafc;
+      --green: #2f9e44;
+      --shadow: 0 14px 34px rgba(31, 41, 51, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: #dff6f8;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero {
+      padding: 38px 0 30px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .lead {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 20px;
+    }
+
+    main {
+      padding: 28px 0 42px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      padding: 8px 12px;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .lesson {
+      display: flex;
+      flex-direction: column;
+      min-height: 250px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+
+    .tag {
+      width: fit-content;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: #075866;
+      padding: 5px 9px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .lesson h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .lesson p {
+      color: var(--muted);
+    }
+
+    .lesson a,
+    .soon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      min-height: 42px;
+      margin-top: auto;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .lesson a {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .soon {
+      background: #edf2f7;
+      color: var(--muted);
+    }
+
+    .note {
+      margin-top: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      padding: 16px;
+      color: var(--muted);
+    }
+
+    footer {
+      color: var(--muted);
+      padding: 0 0 34px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .lesson {
+        min-height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="page hero">
+      <h1>Школьные уроки</h1>
+      <p class="lead">Одна страница со ссылками на самостоятельные уроки. Открывайте тему, читайте объяснение, выполняйте задания и проходите тест с самопроверкой.</p>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="toolbar" aria-label="Разделы курса">
+      <span class="chip">Математика</span>
+      <span class="chip">5 класс</span>
+      <span class="chip">Без регистрации</span>
+      <span class="chip">Самопроверка</span>
+    </div>
+
+    <div class="grid">
+      <article class="lesson">
+        <span class="tag">Математика, 5 класс</span>
+        <h2>Дроби: первый шаг</h2>
+        <p>Что такое дробь, где числитель и знаменатель, как читать и сравнивать простые дроби.</p>
+        <a href="https://evpanferkin-oss.github.io/fractions-grade-5/">Открыть урок</a>
+      </article>
+
+      <article class="lesson">
+        <span class="tag">Математика, 5 класс</span>
+        <h2>Сравнение дробей</h2>
+        <p>Будущий урок: дроби с одинаковыми знаменателями и одинаковыми числителями.</p>
+        <span class="soon">Скоро</span>
+      </article>
+
+      <article class="lesson">
+        <span class="tag">Математика, 5 класс</span>
+        <h2>Сложение дробей</h2>
+        <p>Будущий урок: как складывать дроби с одинаковыми знаменателями.</p>
+        <span class="soon">Скоро</span>
+      </article>
+    </div>
+
+    <div class="note">
+      <p>Эта страница не собирает имена, телефоны, адреса, ответы или другие персональные данные. Результаты тестов показываются только на странице конкретного урока.</p>
+    </div>
+  </main>
+
+  <footer class="page">
+    <p>Для ученика нужна только ссылка на эту страницу. Аккаунт GitHub не требуется.</p>
+  </footer>
+</body>
+</html>
